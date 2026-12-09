@@ -79,7 +79,7 @@ h2 { margin:0; font-size:1.85rem; line-height:1.3; letter-spacing:-.035em; font-
   .hero-intro { margin-block:16px 20px; font-size:1rem; line-height:1.6; }
   .hero-note { margin-top:12px; }
   .math-scene { height:235px; }
-  .math-scene svg { height:215px; margin-top:0; }
+  .math-scene svg { height:180px; margin-top:17px; }
   .scene-caption { bottom:14px; }
 }
 @media (max-width:440px) {
