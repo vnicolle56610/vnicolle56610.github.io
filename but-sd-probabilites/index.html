@@ -21,6 +21,20 @@
   </header>
 
   <main>
+    <section class="update-banner" role="status" data-until="2026-12-16">
+      <p class="update-banner-title">Nouvelle version : TD de synthèse (12/12/2026)</p>
+      <p>Deux exercices ajoutés, avec leur corrigé : exercice 10 (dénombrement) et exercice 11 (loi binomiale). Les exercices 1 à 9 sont inchangés. Retéléchargez l&#x27;énoncé et le corrigé.</p>
+      <a class="button primary" href="#td100">Voir le TD de synthèse</a>
+    </section>
+    <script>
+      document.querySelectorAll("[data-until]").forEach(function (el) {
+        if (new Date().toISOString().slice(0, 10) > el.dataset.until) {
+          el.hidden = true;
+          var card = el.closest(".is-updated");
+          if (card) card.classList.remove("is-updated");
+        }
+      });
+    </script>
     <section class="toolbar" aria-label="Accès rapide">
       <a href="#td1">TD 1</a>
       <a href="#td2">TD 2</a>
@@ -39,7 +53,7 @@
           <p>Énoncé et corrigé du TD 1 de probabilités.</p>
         </div>
         <div class="actions" aria-label="Documents du TD 1">
-          <a class="button primary" href="feuille1.pdf">Énoncé</a>
+          <a class="button primary" href="feuille1.pdf?v=a9fd7549d78d">Énoncé</a>
           <a class="button" href="corrige_TD1_probabilites_BUTSD.pdf?v=9f986cab62ec">Corrigé</a>
         </div>
       </article>
@@ -51,7 +65,7 @@
           <p>Énoncé et corrigé du TD 2 de probabilités.</p>
         </div>
         <div class="actions" aria-label="Documents du TD 2">
-          <a class="button primary" href="feuille2.pdf">Énoncé</a>
+          <a class="button primary" href="feuille2.pdf?v=3ce2e58c0159">Énoncé</a>
           <a class="button" href="corrige_TD2_probabilites_BUTSD.pdf?v=28c0ddc68ef8">Corrigé</a>
         </div>
       </article>
@@ -63,7 +77,7 @@
           <p>Énoncé et corrigé du TD 3 de probabilités.</p>
         </div>
         <div class="actions" aria-label="Documents du TD 3">
-          <a class="button primary" href="feuille3.pdf">Énoncé</a>
+          <a class="button primary" href="feuille3.pdf?v=33f63b2f2dd6">Énoncé</a>
           <a class="button" href="corrige_TD3_probabilites_BUTSD.pdf?v=b34a219270f9">Corrigé</a>
         </div>
       </article>
@@ -76,7 +90,7 @@
         </div>
         <div class="actions" aria-label="Documents du TD 4">
           <a class="button" href="probabilite_variable_aleatoire_loi_discrete_progressif.pdf" title="probabilite_variable_aleatoire_loi_discrete_progressif.pdf">Rappel de cours</a>
-          <a class="button primary" href="feuille4.pdf">Énoncé</a>
+          <a class="button primary" href="feuille4.pdf?v=ff910e3f3375">Énoncé</a>
           <a class="button" href="corrige_TD4_probabilites_BUTSD.pdf?v=25e4b4298072">Corrigé</a>
         </div>
       </article>
@@ -90,7 +104,7 @@
         <div class="actions" aria-label="Documents du TD 5">
           <a class="button" href="preliminaire_TD5_lois_discretes.pdf" title="preliminaire_TD5_lois_discretes.pdf">Préliminaires</a>
           <a class="button" href="fiche_lois_discretes_TD5.pdf" title="fiche_lois_discretes_TD5.pdf">Fiche de formules</a>
-          <a class="button primary" href="feuille5.pdf">Énoncé</a>
+          <a class="button primary" href="feuille5.pdf?v=29e95e47473d">Énoncé</a>
           <a class="button" href="corrige_TD5_probabilites_BUTSD.pdf?v=0e34148816d6">Corrigé</a>
         </div>
       </article>
@@ -103,27 +117,29 @@
         </div>
         <div class="actions" aria-label="Documents du TD 6">
           <a class="button" href="preliminaire_TD6_lois_continues.pdf" title="preliminaire_TD6_lois_continues.pdf">Préliminaires</a>
-          <a class="button primary" href="feuille6.pdf">Énoncé</a>
+          <a class="button primary" href="feuille6.pdf?v=d7f29426f6ee">Énoncé</a>
           <a class="button" href="corrige_TD6_probabilites_BUTSD.pdf?v=c8094169adff">Corrigé</a>
         </div>
       </article>
 
-      <article class="td-card" id="td100">
+      <article class="td-card is-updated" id="td100">
         <div class="td-main">
           <p class="number">TD de synthèse</p>
+          <p class="update-badge" data-until="2026-12-16">Nouvelle version du 12/12/2026</p>
           <h2>Révision avant l&#x27;examen</h2>
+          <p class="update-note" data-until="2026-12-16">Deux exercices ajoutés, avec leur corrigé : exercice 10 (dénombrement) et exercice 11 (loi binomiale). Les exercices 1 à 9 sont inchangés. Retéléchargez l&#x27;énoncé et le corrigé.</p>
           <p>Énoncé et corrigé du TD de synthèse de probabilités.</p>
         </div>
         <div class="actions" aria-label="Documents du TD de synthèse">
-          <a class="button primary" href="TD_special_revision_probabilites_BUTSD.pdf">Énoncé</a>
-          <a class="button" href="corrige_TD_special_revision_probabilites_BUTSD.pdf?v=661146d12afe">Corrigé</a>
+          <a class="button primary" href="TD_special_revision_probabilites_BUTSD.pdf?v=fa5db6268993">Énoncé</a>
+          <a class="button" href="corrige_TD_special_revision_probabilites_BUTSD.pdf?v=baf723bf6968">Corrigé</a>
         </div>
       </article>
     </section>
   </main>
 
   <footer>
-    <p><a href="/">Retour à l'accueil</a> · Dernière mise à jour : 08/12/2026.</p>
+    <p><a href="/">Retour à l'accueil</a> · Dernière mise à jour : 12/12/2026.</p>
   </footer>
 </body>
 </html>

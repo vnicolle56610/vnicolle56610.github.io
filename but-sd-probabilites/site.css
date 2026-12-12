@@ -202,6 +202,54 @@ footer p {
   padding-top: 1rem;
 }
 
+/* Annonce « Nouvelle version » (clé nouvelle_version de publication_but_sd.json) */
+.update-banner {
+  margin-bottom: 1.25rem;
+  border: 2px solid #d97706;
+  border-left-width: 8px;
+  border-radius: 8px;
+  padding: 1rem 1.15rem;
+  background: #fff7e6;
+}
+
+.update-banner p {
+  margin-bottom: 0.65rem;
+}
+
+.update-banner-title {
+  color: #9a3412;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.update-banner-title::before {
+  content: "\2605  ";
+}
+
+.td-card.is-updated {
+  border: 2px solid #d97706;
+  box-shadow: 0 0 0 4px #fde7c2;
+}
+
+.update-badge {
+  width: fit-content;
+  margin-bottom: 0.45rem;
+  border-radius: 999px;
+  padding: 0.18rem 0.7rem;
+  color: #ffffff;
+  background: #c2410c;
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.td-main .update-note {
+  margin-bottom: 0.45rem;
+  color: #7c2d12;
+  font-weight: 700;
+}
+
 @media (max-width: 720px) {
   .site-header {
     display: block;
